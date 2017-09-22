@@ -18,7 +18,9 @@ It is suggested to locate an error or a bug in code as soon as possible, prefera
 
 ![Bugs](http://www.professionalqa.com/assets/images/software-testing.png)
 
-`Table of Factors`
+```java
+System.out.println("This is a table of Factors");
+```
 
 | Factor | Prevention |
 | ------: | ---------- |
